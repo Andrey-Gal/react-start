@@ -1,0 +1,14 @@
+.app {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  gap: 1rem;
+  font-family: system-ui, Arial, sans-serif;
+}
+button {
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+button:active { transform: scale(0.98); }
